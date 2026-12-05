@@ -1,8 +1,6 @@
 # 石帮鱼桌面工具
 
-用于 Windows 的桌面工具：
+- [小便笺](little-sticky-notes/README.md)：Windows 桌面便笺，适合放在主屏或副屏。
+- [VistaFocus 1.2](vistafocus/README.md)：用电脑摄像头检测在席状态，可设置离席锁屏。解锁仍由 Windows Hello 等系统功能处理。
 
-- **小便笺**：在桌面或副屏上放置可编辑的便笺。
-- **VistaFocus**：使用摄像头检测在席状态，离席时锁定 Windows。它不负责解锁，解锁仍使用 Windows Hello 等系统功能。
-
-Windows 便携版发布后将放在 [Releases](../../releases)。下载 ZIP 后完整解压，再运行对应的 `.exe`。
+Windows 便携版发布后将放到 [Releases](https://github.com/luyisitao/stonefish-desktop-tools/releases)。从源码构建请分别查看项目说明。

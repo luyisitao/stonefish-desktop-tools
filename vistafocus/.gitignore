@@ -1,0 +1,16 @@
+build/
+dist/
+__pycache__/
+*.pyc
+*.exe
+*.log
+.env
+.env.*
+*.pfx
+*.pem
+*.sqlite*
+*.db
+/.venv/
+/venv/
+/models/*.task
+/models/*.download
